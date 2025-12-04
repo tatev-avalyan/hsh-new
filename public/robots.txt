@@ -1,0 +1,14 @@
+# *
+User-agent: *
+Allow: /
+
+# *
+User-agent: *
+Disallow: /admin
+Disallow: /api
+
+# Host
+Host: https://hshfurnitures.com
+
+# Sitemaps
+Sitemap: https://hshfurnitures.com/sitemap.xml
